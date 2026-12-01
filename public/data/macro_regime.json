@@ -9,11 +9,11 @@
   },
   "inflation": {
     "direction": "Falling",
-    "score": -0.0413
+    "score": -0.0627
   },
   "stress": {
     "direction": "Rising",
-    "score": 0.1142
+    "score": 0.0701
   },
   "indicators": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "name": "Commodity proxy 3m",
-      "value": "-4.03%",
+      "value": "-6.17%",
       "signal": "inflation"
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "name": "VIX 3m change",
-      "value": "11.88 pts",
+      "value": "7.47 pts",
       "signal": "stress"
     }
   ],

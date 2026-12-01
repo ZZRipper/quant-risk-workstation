@@ -7,19 +7,19 @@
   },
   {
     "name": "Size beta",
-    "value": 0.376,
+    "value": 0.375,
     "limit": 0.2,
     "status": "Breach"
   },
   {
     "name": "Value beta",
-    "value": -0.799,
+    "value": -0.801,
     "limit": 0.2,
     "status": "Breach"
   },
   {
     "name": "Momentum beta",
-    "value": 0.799,
+    "value": 0.801,
     "limit": 0.25,
     "status": "Breach"
   },
@@ -43,13 +43,13 @@
   },
   {
     "name": "USD beta",
-    "value": -0.336,
+    "value": -0.337,
     "limit": 0.2,
     "status": "Breach"
   },
   {
     "name": "Commodity beta",
-    "value": 0.314,
+    "value": 0.316,
     "limit": 0.2,
     "status": "Breach"
   }
