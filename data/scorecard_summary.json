@@ -5,7 +5,7 @@
     "Revise": 16,
     "Reject": 4
   },
-  "averageScore": 47.9,
+  "averageScore": 48.0,
   "topStrategy": {
     "id": "STR-15",
     "name": "WQ Alpha 078 - Correlation Break",
@@ -15,13 +15,13 @@
   "middleStrategy": {
     "id": "STR-05",
     "name": "WQ Alpha 021 - Trend Stability",
-    "score": 48.7,
+    "score": 48.9,
     "decision": "Revise"
   },
   "bottomStrategy": {
     "id": "STR-09",
     "name": "WQ Alpha 041 - High-Low Range",
-    "score": 25.9,
+    "score": 25.7,
     "decision": "Reject"
   },
   "mostCrowded": {
@@ -32,7 +32,7 @@
   "highestOosSharpe": {
     "id": "STR-14",
     "name": "WQ Alpha 071 - Composite Rank",
-    "oosSharpe": 1.36
+    "oosSharpe": 1.37
   },
   "worstOosDrawdown": {
     "id": "STR-03",
@@ -54,13 +54,13 @@
         "costEfficiency": 0.0,
         "diversification": 42.3,
         "factorIndependence": 12.0,
-        "paperBehavior": 78.5,
+        "paperBehavior": 79.0,
         "hitRate": 59.0
       },
       "oosSharpe": 1.02,
       "oosDrawdown": -17.86,
       "sharpeDecay": 0.37,
-      "paperPnl": 28026.45,
+      "paperPnl": 28842.38,
       "maxCorrelation": 0.731,
       "dominantFactor": "Credit beta",
       "strengths": [
@@ -79,23 +79,23 @@
       "id": "STR-05",
       "name": "WQ Alpha 021 - Trend Stability",
       "sleeve": "Trend",
-      "score": 48.7,
+      "score": 48.9,
       "decision": "Revise",
       "recommendedAction": "Research changes before adding capital",
       "components": {
-        "oosPerformance": 79.6,
+        "oosPerformance": 80.1,
         "robustness": 100.0,
         "drawdownControl": 10.9,
         "costEfficiency": 0.0,
         "diversification": 24.8,
-        "factorIndependence": 39.2,
-        "paperBehavior": 14.0,
+        "factorIndependence": 39.3,
+        "paperBehavior": 14.6,
         "hitRate": 61.0
       },
-      "oosSharpe": 1.03,
+      "oosSharpe": 1.04,
       "oosDrawdown": -27.27,
       "sharpeDecay": 0.31,
-      "paperPnl": -40188.71,
+      "paperPnl": -38729.58,
       "maxCorrelation": 0.801,
       "dominantFactor": "Value beta",
       "strengths": [
@@ -113,7 +113,7 @@
       "id": "STR-09",
       "name": "WQ Alpha 041 - High-Low Range",
       "sleeve": "Volatility",
-      "score": 25.9,
+      "score": 25.7,
       "decision": "Reject",
       "recommendedAction": "Remove from active candidate set",
       "components": {
@@ -121,16 +121,16 @@
         "robustness": 78.3,
         "drawdownControl": 0.0,
         "costEfficiency": 0.0,
-        "diversification": 66.0,
+        "diversification": 65.0,
         "factorIndependence": 32.3,
-        "paperBehavior": 6.6,
+        "paperBehavior": 6.2,
         "hitRate": 51.5
       },
       "oosSharpe": -0.31,
       "oosDrawdown": -32.32,
       "sharpeDecay": -0.13,
-      "paperPnl": -6245.37,
-      "maxCorrelation": 0.636,
+      "paperPnl": -6251.13,
+      "maxCorrelation": 0.64,
       "dominantFactor": "Credit beta",
       "strengths": [
         "Limited Sharpe decay"
