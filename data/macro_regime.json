@@ -9,7 +9,7 @@
   },
   "inflation": {
     "direction": "Falling",
-    "score": -0.0552
+    "score": -0.0638
   },
   "stress": {
     "direction": "Rising",
@@ -38,12 +38,12 @@
     },
     {
       "name": "10Y breakeven change",
-      "value": "-0.24 pts",
+      "value": "-0.26 pts",
       "signal": "inflation"
     },
     {
       "name": "Commodity proxy 3m",
-      "value": "-5.42%",
+      "value": "-6.26%",
       "signal": "inflation"
     },
     {
