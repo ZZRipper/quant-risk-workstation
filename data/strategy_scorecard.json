@@ -1,26 +1,59 @@
 [
   {
-    "id": "STR-15",
-    "name": "WQ Alpha 078 - Correlation Break",
-    "sleeve": "Correlation",
-    "score": 59.3,
+    "id": "STR-14",
+    "name": "WQ Alpha 071 - Composite Rank",
+    "sleeve": "Composite",
+    "score": 58.7,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 77.9,
+      "oosPerformance": 93.1,
+      "robustness": 100.0,
+      "drawdownControl": 42.9,
+      "costEfficiency": 0.0,
+      "diversification": 51.0,
+      "factorIndependence": 30.5,
+      "paperBehavior": 13.2,
+      "hitRate": 60.5
+    },
+    "oosSharpe": 1.34,
+    "oosDrawdown": -19.28,
+    "sharpeDecay": 0.83,
+    "paperPnl": -21497.58,
+    "maxCorrelation": 0.696,
+    "dominantFactor": "Credit beta",
+    "strengths": [
+      "OOS performance remains strong",
+      "Limited Sharpe decay"
+    ],
+    "weaknesses": [
+      "OOS drawdown is high",
+      "Cost or turnover drag is high",
+      "Crowded factor beta: Credit beta"
+    ]
+  },
+  {
+    "id": "STR-15",
+    "name": "WQ Alpha 078 - Correlation Break",
+    "sleeve": "Correlation",
+    "score": 58.6,
+    "decision": "Revise",
+    "recommendedAction": "Research changes before adding capital",
+    "components": {
+      "oosPerformance": 77.0,
       "robustness": 100.0,
       "drawdownControl": 48.6,
       "costEfficiency": 0.0,
-      "diversification": 48.8,
+      "diversification": 45.5,
       "factorIndependence": 12.0,
-      "paperBehavior": 78.9,
-      "hitRate": 59.0
+      "paperBehavior": 78.4,
+      "hitRate": 58.0
     },
-    "oosSharpe": 0.99,
+    "oosSharpe": 0.97,
     "oosDrawdown": -17.86,
-    "sharpeDecay": 0.33,
-    "paperPnl": 28199.47,
-    "maxCorrelation": 0.705,
+    "sharpeDecay": 0.3,
+    "paperPnl": 26530.97,
+    "maxCorrelation": 0.718,
     "dominantFactor": "Credit beta",
     "strengths": [
       "OOS performance remains strong",
@@ -33,64 +66,32 @@
     ]
   },
   {
-    "id": "STR-14",
-    "name": "WQ Alpha 071 - Composite Rank",
-    "sleeve": "Composite",
-    "score": 58.2,
-    "decision": "Revise",
-    "recommendedAction": "Research changes before adding capital",
-    "components": {
-      "oosPerformance": 93.1,
-      "robustness": 100.0,
-      "drawdownControl": 42.9,
-      "costEfficiency": 0.0,
-      "diversification": 45.8,
-      "factorIndependence": 30.6,
-      "paperBehavior": 13.6,
-      "hitRate": 60.5
-    },
-    "oosSharpe": 1.34,
-    "oosDrawdown": -19.28,
-    "sharpeDecay": 0.8,
-    "paperPnl": -20583.74,
-    "maxCorrelation": 0.717,
-    "dominantFactor": "Credit beta",
-    "strengths": [
-      "OOS performance remains strong",
-      "Limited Sharpe decay"
-    ],
-    "weaknesses": [
-      "OOS drawdown is high",
-      "Cost or turnover drag is high",
-      "Crowded factor beta: Credit beta"
-    ]
-  },
-  {
     "id": "STR-19",
     "name": "WQ Alpha 096 - Risk Controlled Momentum",
     "sleeve": "Momentum",
-    "score": 55.7,
+    "score": 56.6,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
       "oosPerformance": 76.6,
-      "robustness": 87.4,
+      "robustness": 86.9,
       "drawdownControl": 41.3,
       "costEfficiency": 0.0,
-      "diversification": 63.7,
-      "factorIndependence": 49.3,
-      "paperBehavior": 18.8,
-      "hitRate": 70.5
+      "diversification": 74.8,
+      "factorIndependence": 49.2,
+      "paperBehavior": 18.3,
+      "hitRate": 69.5
     },
     "oosSharpe": 0.96,
     "oosDrawdown": -19.68,
-    "sharpeDecay": 0.03,
-    "paperPnl": -23417.9,
-    "maxCorrelation": 0.645,
+    "sharpeDecay": 0.02,
+    "paperPnl": -23435.1,
+    "maxCorrelation": 0.601,
     "dominantFactor": "Credit beta",
     "strengths": [
       "OOS performance remains strong",
-      "Limited Sharpe decay"
+      "Limited Sharpe decay",
+      "Low recent correlation pressure"
     ],
     "weaknesses": [
       "OOS drawdown is high",
@@ -102,24 +103,24 @@
     "id": "STR-07",
     "name": "WQ Alpha 028 - Correlation Reversal",
     "sleeve": "Correlation",
-    "score": 55.5,
+    "score": 55.3,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 75.3,
+      "oosPerformance": 74.9,
       "robustness": 100.0,
       "drawdownControl": 50.6,
       "costEfficiency": 0.0,
-      "diversification": 6.0,
-      "factorIndependence": 13.3,
-      "paperBehavior": 83.0,
-      "hitRate": 69.0
+      "diversification": 6.5,
+      "factorIndependence": 13.2,
+      "paperBehavior": 82.4,
+      "hitRate": 68.5
     },
-    "oosSharpe": 0.93,
+    "oosSharpe": 0.92,
     "oosDrawdown": -17.36,
     "sharpeDecay": 0.39,
-    "paperPnl": 14668.68,
-    "maxCorrelation": 0.876,
+    "paperPnl": 12514.16,
+    "maxCorrelation": 0.874,
     "dominantFactor": "Credit beta",
     "strengths": [
       "OOS performance remains strong",
@@ -136,23 +137,23 @@
     "id": "STR-08",
     "name": "WQ Alpha 032 - VWAP Mean Reversion",
     "sleeve": "Reversion",
-    "score": 54.0,
+    "score": 54.3,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 77.5,
+      "oosPerformance": 77.0,
       "robustness": 100.0,
-      "drawdownControl": 46.8,
+      "drawdownControl": 49.6,
       "costEfficiency": 0.0,
       "diversification": 0.0,
       "factorIndependence": 0.0,
-      "paperBehavior": 81.0,
+      "paperBehavior": 80.4,
       "hitRate": 79.5
     },
-    "oosSharpe": 0.98,
-    "oosDrawdown": -18.31,
+    "oosSharpe": 0.97,
+    "oosDrawdown": -17.59,
     "sharpeDecay": 0.39,
-    "paperPnl": 24234.08,
+    "paperPnl": 19052.53,
     "maxCorrelation": 0.923,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -170,23 +171,23 @@
     "id": "STR-12",
     "name": "WQ Alpha 055 - Turnover Reversal",
     "sleeve": "Liquidity",
-    "score": 53.9,
+    "score": 54.0,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 80.9,
+      "oosPerformance": 81.4,
       "robustness": 100.0,
       "drawdownControl": 43.4,
       "costEfficiency": 0.0,
       "diversification": 0.0,
       "factorIndependence": 0.0,
-      "paperBehavior": 79.9,
+      "paperBehavior": 79.4,
       "hitRate": 69.0
     },
-    "oosSharpe": 1.06,
+    "oosSharpe": 1.07,
     "oosDrawdown": -19.16,
-    "sharpeDecay": 0.86,
-    "paperPnl": 26930.05,
+    "sharpeDecay": 0.88,
+    "paperPnl": 25906.16,
     "maxCorrelation": 0.98,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -204,24 +205,24 @@
     "id": "STR-10",
     "name": "WQ Alpha 043 - Volume Acceleration",
     "sleeve": "Volume",
-    "score": 51.8,
+    "score": 50.3,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 75.3,
+      "oosPerformance": 74.0,
       "robustness": 100.0,
       "drawdownControl": 50.8,
       "costEfficiency": 0.0,
-      "diversification": 17.0,
-      "factorIndependence": 3.0,
-      "paperBehavior": 33.5,
-      "hitRate": 68.5
+      "diversification": 14.5,
+      "factorIndependence": 3.1,
+      "paperBehavior": 22.2,
+      "hitRate": 68.0
     },
-    "oosSharpe": 0.93,
+    "oosSharpe": 0.9,
     "oosDrawdown": -17.3,
-    "sharpeDecay": 0.87,
-    "paperPnl": -1769.41,
-    "maxCorrelation": 0.832,
+    "sharpeDecay": 0.83,
+    "paperPnl": -3729.21,
+    "maxCorrelation": 0.842,
     "dominantFactor": "Credit beta",
     "strengths": [
       "OOS performance remains strong",
@@ -234,39 +235,6 @@
     ]
   },
   {
-    "id": "STR-13",
-    "name": "WQ Alpha 060 - Price Volume Rank",
-    "sleeve": "Volume",
-    "score": 51.4,
-    "decision": "Revise",
-    "recommendedAction": "Research changes before adding capital",
-    "components": {
-      "oosPerformance": 84.8,
-      "robustness": 100.0,
-      "drawdownControl": 15.7,
-      "costEfficiency": 0.0,
-      "diversification": 38.0,
-      "factorIndependence": 24.3,
-      "paperBehavior": 18.8,
-      "hitRate": 64.5
-    },
-    "oosSharpe": 1.15,
-    "oosDrawdown": -26.08,
-    "sharpeDecay": 0.71,
-    "paperPnl": -34853.4,
-    "maxCorrelation": 0.748,
-    "dominantFactor": "Credit beta",
-    "strengths": [
-      "OOS performance remains strong",
-      "Limited Sharpe decay"
-    ],
-    "weaknesses": [
-      "OOS drawdown is high",
-      "Cost or turnover drag is high",
-      "High correlation with STR-11"
-    ]
-  },
-  {
     "id": "STR-01",
     "name": "WQ Alpha 001 - Short-Term Reversal",
     "sleeve": "Reversal",
@@ -274,19 +242,19 @@
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 75.7,
+      "oosPerformance": 76.2,
       "robustness": 100.0,
       "drawdownControl": 24.4,
       "costEfficiency": 0.0,
       "diversification": 0.0,
       "factorIndependence": 0.0,
-      "paperBehavior": 86.1,
+      "paperBehavior": 85.5,
       "hitRate": 67.0
     },
-    "oosSharpe": 0.94,
+    "oosSharpe": 0.95,
     "oosDrawdown": -23.91,
-    "sharpeDecay": 0.61,
-    "paperPnl": 29346.68,
+    "sharpeDecay": 0.63,
+    "paperPnl": 27162.84,
     "maxCorrelation": 0.98,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -304,24 +272,24 @@
     "id": "STR-17",
     "name": "WQ Alpha 088 - Liquidity Adjusted Momentum",
     "sleeve": "Liquidity",
-    "score": 49.9,
+    "score": 49.8,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 81.8,
+      "oosPerformance": 80.9,
       "robustness": 100.0,
       "drawdownControl": 13.3,
       "costEfficiency": 0.0,
-      "diversification": 30.2,
-      "factorIndependence": 34.3,
-      "paperBehavior": 15.7,
+      "diversification": 32.0,
+      "factorIndependence": 34.2,
+      "paperBehavior": 15.2,
       "hitRate": 61.0
     },
-    "oosSharpe": 1.08,
+    "oosSharpe": 1.06,
     "oosDrawdown": -26.68,
     "sharpeDecay": 0.57,
-    "paperPnl": -38720.48,
-    "maxCorrelation": 0.779,
+    "paperPnl": -41552.78,
+    "maxCorrelation": 0.772,
     "dominantFactor": "Value beta",
     "strengths": [
       "OOS performance remains strong",
@@ -330,7 +298,40 @@
     "weaknesses": [
       "OOS drawdown is high",
       "Cost or turnover drag is high",
-      "High correlation with STR-05, STR-11, STR-16"
+      "High correlation with STR-11, STR-05, STR-16"
+    ]
+  },
+  {
+    "id": "STR-13",
+    "name": "WQ Alpha 060 - Price Volume Rank",
+    "sleeve": "Volume",
+    "score": 49.6,
+    "decision": "Revise",
+    "recommendedAction": "Research changes before adding capital",
+    "components": {
+      "oosPerformance": 83.5,
+      "robustness": 100.0,
+      "drawdownControl": 9.0,
+      "costEfficiency": 0.0,
+      "diversification": 34.0,
+      "factorIndependence": 24.2,
+      "paperBehavior": 18.3,
+      "hitRate": 64.5
+    },
+    "oosSharpe": 1.12,
+    "oosDrawdown": -27.75,
+    "sharpeDecay": 0.69,
+    "paperPnl": -39634.41,
+    "maxCorrelation": 0.764,
+    "dominantFactor": "Credit beta",
+    "strengths": [
+      "OOS performance remains strong",
+      "Limited Sharpe decay"
+    ],
+    "weaknesses": [
+      "OOS drawdown is high",
+      "Cost or turnover drag is high",
+      "High correlation with STR-11"
     ]
   },
   {
@@ -341,20 +342,20 @@
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 79.6,
+      "oosPerformance": 78.8,
       "robustness": 100.0,
       "drawdownControl": 10.9,
       "costEfficiency": 0.0,
-      "diversification": 30.2,
+      "diversification": 33.8,
       "factorIndependence": 39.6,
-      "paperBehavior": 15.7,
-      "hitRate": 61.5
+      "paperBehavior": 15.2,
+      "hitRate": 61.0
     },
-    "oosSharpe": 1.03,
+    "oosSharpe": 1.01,
     "oosDrawdown": -27.27,
-    "sharpeDecay": 0.29,
-    "paperPnl": -36331.43,
-    "maxCorrelation": 0.779,
+    "sharpeDecay": 0.28,
+    "paperPnl": -38089.07,
+    "maxCorrelation": 0.765,
     "dominantFactor": "Value beta",
     "strengths": [
       "OOS performance remains strong",
@@ -363,7 +364,7 @@
     "weaknesses": [
       "OOS drawdown is high",
       "Cost or turnover drag is high",
-      "High correlation with STR-17, STR-06, STR-02"
+      "High correlation with STR-17, STR-06, STR-15"
     ]
   },
   {
@@ -374,20 +375,20 @@
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 80.1,
+      "oosPerformance": 79.6,
       "robustness": 100.0,
       "drawdownControl": 17.4,
       "costEfficiency": 0.0,
-      "diversification": 24.5,
+      "diversification": 26.2,
       "factorIndependence": 11.3,
-      "paperBehavior": 17.7,
-      "hitRate": 63.0
+      "paperBehavior": 17.2,
+      "hitRate": 62.5
     },
-    "oosSharpe": 1.04,
+    "oosSharpe": 1.03,
     "oosDrawdown": -25.66,
-    "sharpeDecay": 0.37,
-    "paperPnl": -50419.44,
-    "maxCorrelation": 0.802,
+    "sharpeDecay": 0.36,
+    "paperPnl": -51104.67,
+    "maxCorrelation": 0.795,
     "dominantFactor": "Value beta",
     "strengths": [
       "OOS performance remains strong",
@@ -407,20 +408,20 @@
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 87.9,
+      "oosPerformance": 87.4,
       "robustness": 100.0,
       "drawdownControl": 0.0,
       "costEfficiency": 0.0,
-      "diversification": 24.5,
+      "diversification": 26.2,
       "factorIndependence": 5.3,
-      "paperBehavior": 15.7,
-      "hitRate": 77.0
+      "paperBehavior": 15.2,
+      "hitRate": 76.0
     },
-    "oosSharpe": 1.22,
+    "oosSharpe": 1.21,
     "oosDrawdown": -34.42,
-    "sharpeDecay": 0.51,
-    "paperPnl": -119650.33,
-    "maxCorrelation": 0.802,
+    "sharpeDecay": 0.49,
+    "paperPnl": -123617.28,
+    "maxCorrelation": 0.795,
     "dominantFactor": "Value beta",
     "strengths": [
       "OOS performance remains strong",
@@ -433,59 +434,27 @@
     ]
   },
   {
-    "id": "STR-03",
-    "name": "WQ Alpha 006 - Volume Price Divergence",
-    "sleeve": "Volume",
-    "score": 46.2,
-    "decision": "Revise",
-    "recommendedAction": "Research changes before adding capital",
-    "components": {
-      "oosPerformance": 61.3,
-      "robustness": 100.0,
-      "drawdownControl": 0.0,
-      "costEfficiency": 0.0,
-      "diversification": 69.2,
-      "factorIndependence": 29.2,
-      "paperBehavior": 13.6,
-      "hitRate": 64.5
-    },
-    "oosSharpe": 0.71,
-    "oosDrawdown": -36.63,
-    "sharpeDecay": 0.56,
-    "paperPnl": -31557.72,
-    "maxCorrelation": 0.623,
-    "dominantFactor": "Credit beta",
-    "strengths": [
-      "Limited Sharpe decay"
-    ],
-    "weaknesses": [
-      "OOS drawdown is high",
-      "Cost or turnover drag is high",
-      "Crowded factor beta: Credit beta"
-    ]
-  },
-  {
     "id": "STR-11",
     "name": "WQ Alpha 051 - Decay Momentum",
     "sleeve": "Momentum",
-    "score": 46.0,
+    "score": 44.8,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 78.3,
+      "oosPerformance": 77.0,
       "robustness": 100.0,
-      "drawdownControl": 10.8,
+      "drawdownControl": 6.0,
       "costEfficiency": 0.0,
-      "diversification": 12.2,
-      "factorIndependence": 30.1,
-      "paperBehavior": 11.6,
-      "hitRate": 56.0
+      "diversification": 11.8,
+      "factorIndependence": 30.0,
+      "paperBehavior": 11.1,
+      "hitRate": 55.0
     },
-    "oosSharpe": 1.0,
-    "oosDrawdown": -27.29,
-    "sharpeDecay": 0.4,
-    "paperPnl": -42652.73,
-    "maxCorrelation": 0.851,
+    "oosSharpe": 0.97,
+    "oosDrawdown": -28.5,
+    "sharpeDecay": 0.37,
+    "paperPnl": -47663.93,
+    "maxCorrelation": 0.853,
     "dominantFactor": "Credit beta",
     "strengths": [
       "OOS performance remains strong",
@@ -498,27 +467,59 @@
     ]
   },
   {
-    "id": "STR-16",
-    "name": "WQ Alpha 083 - Range Momentum",
-    "sleeve": "Volatility",
-    "score": 42.0,
+    "id": "STR-03",
+    "name": "WQ Alpha 006 - Volume Price Divergence",
+    "sleeve": "Volume",
+    "score": 44.7,
     "decision": "Revise",
     "recommendedAction": "Research changes before adding capital",
     "components": {
-      "oosPerformance": 69.2,
+      "oosPerformance": 58.0,
       "robustness": 100.0,
       "drawdownControl": 0.0,
       "costEfficiency": 0.0,
-      "diversification": 12.2,
-      "factorIndependence": 27.0,
-      "paperBehavior": 15.7,
-      "hitRate": 51.0
+      "diversification": 62.7,
+      "factorIndependence": 29.1,
+      "paperBehavior": 13.2,
+      "hitRate": 64.5
     },
-    "oosSharpe": 0.79,
+    "oosSharpe": 0.68,
+    "oosDrawdown": -37.67,
+    "sharpeDecay": 0.54,
+    "paperPnl": -33908.44,
+    "maxCorrelation": 0.649,
+    "dominantFactor": "Credit beta",
+    "strengths": [
+      "Limited Sharpe decay"
+    ],
+    "weaknesses": [
+      "OOS drawdown is high",
+      "Cost or turnover drag is high",
+      "Crowded factor beta: Credit beta"
+    ]
+  },
+  {
+    "id": "STR-16",
+    "name": "WQ Alpha 083 - Range Momentum",
+    "sleeve": "Volatility",
+    "score": 41.7,
+    "decision": "Revise",
+    "recommendedAction": "Research changes before adding capital",
+    "components": {
+      "oosPerformance": 68.4,
+      "robustness": 100.0,
+      "drawdownControl": 0.0,
+      "costEfficiency": 0.0,
+      "diversification": 11.8,
+      "factorIndependence": 26.9,
+      "paperBehavior": 15.2,
+      "hitRate": 50.5
+    },
+    "oosSharpe": 0.77,
     "oosDrawdown": -32.54,
-    "sharpeDecay": 0.49,
-    "paperPnl": -31343.16,
-    "maxCorrelation": 0.851,
+    "sharpeDecay": 0.48,
+    "paperPnl": -33120.03,
+    "maxCorrelation": 0.853,
     "dominantFactor": "Credit beta",
     "strengths": [
       "Limited Sharpe decay"
@@ -533,7 +534,7 @@
     "id": "STR-04",
     "name": "WQ Alpha 012 - Open-Close Pressure",
     "sleeve": "Intraday",
-    "score": 37.2,
+    "score": 37.5,
     "decision": "Reject",
     "recommendedAction": "Remove from active candidate set",
     "components": {
@@ -541,16 +542,16 @@
       "robustness": 100.0,
       "drawdownControl": 4.7,
       "costEfficiency": 0.0,
-      "diversification": 89.5,
+      "diversification": 92.5,
       "factorIndependence": 13.2,
-      "paperBehavior": 7.5,
-      "hitRate": 56.0
+      "paperBehavior": 7.0,
+      "hitRate": 55.5
     },
     "oosSharpe": 0.32,
     "oosDrawdown": -28.83,
     "sharpeDecay": 0.72,
-    "paperPnl": -8483.86,
-    "maxCorrelation": 0.542,
+    "paperPnl": -8534.69,
+    "maxCorrelation": 0.53,
     "dominantFactor": "Credit beta",
     "strengths": [
       "Limited Sharpe decay",
@@ -566,56 +567,56 @@
     "id": "STR-18",
     "name": "WQ Alpha 092 - Delayed Reversal",
     "sleeve": "Reversal",
-    "score": 34.8,
+    "score": 33.1,
     "decision": "Reject",
     "recommendedAction": "Remove from active candidate set",
     "components": {
-      "oosPerformance": 49.5,
-      "robustness": 83.4,
+      "oosPerformance": 44.7,
+      "robustness": 80.6,
       "drawdownControl": 23.3,
       "costEfficiency": 0.0,
-      "diversification": 6.0,
+      "diversification": 6.5,
       "factorIndependence": 0.0,
-      "paperBehavior": 9.5,
-      "hitRate": 65.0
+      "paperBehavior": 9.1,
+      "hitRate": 64.5
     },
-    "oosSharpe": 0.59,
+    "oosSharpe": 0.54,
     "oosDrawdown": -24.18,
-    "sharpeDecay": -0.04,
-    "paperPnl": -36642.84,
-    "maxCorrelation": 0.876,
+    "sharpeDecay": -0.09,
+    "paperPnl": -44363.14,
+    "maxCorrelation": 0.874,
     "dominantFactor": "Credit beta",
     "strengths": [
       "Limited Sharpe decay"
     ],
     "weaknesses": [
+      "OOS performance is weak",
       "OOS drawdown is high",
-      "Cost or turnover drag is high",
-      "High correlation with STR-07, STR-08, STR-10"
+      "Cost or turnover drag is high"
     ]
   },
   {
     "id": "STR-20",
     "name": "WQ Alpha 101 - Close To Open Reversal",
     "sleeve": "Intraday",
-    "score": 32.3,
+    "score": 30.8,
     "decision": "Reject",
     "recommendedAction": "Remove from active candidate set",
     "components": {
-      "oosPerformance": 21.6,
+      "oosPerformance": 18.6,
       "robustness": 100.0,
       "drawdownControl": 8.0,
       "costEfficiency": 0.0,
-      "diversification": 32.5,
+      "diversification": 32.8,
       "factorIndependence": 0.0,
-      "paperBehavior": 24.7,
+      "paperBehavior": 15.7,
       "hitRate": 61.5
     },
-    "oosSharpe": 0.3,
+    "oosSharpe": 0.27,
     "oosDrawdown": -28.01,
-    "sharpeDecay": 0.33,
-    "paperPnl": -2987.03,
-    "maxCorrelation": 0.77,
+    "sharpeDecay": 0.32,
+    "paperPnl": -4538.6,
+    "maxCorrelation": 0.769,
     "dominantFactor": "Credit beta",
     "strengths": [
       "Limited Sharpe decay"
@@ -630,24 +631,24 @@
     "id": "STR-09",
     "name": "WQ Alpha 041 - High-Low Range",
     "sleeve": "Volatility",
-    "score": 25.6,
+    "score": 24.8,
     "decision": "Reject",
     "recommendedAction": "Remove from active candidate set",
     "components": {
       "oosPerformance": 0.0,
-      "robustness": 75.4,
+      "robustness": 74.3,
       "drawdownControl": 0.0,
       "costEfficiency": 0.0,
-      "diversification": 68.8,
-      "factorIndependence": 32.3,
-      "paperBehavior": 6.4,
+      "diversification": 62.7,
+      "factorIndependence": 32.2,
+      "paperBehavior": 6.0,
       "hitRate": 51.5
     },
-    "oosSharpe": -0.35,
-    "oosDrawdown": -32.32,
-    "sharpeDecay": -0.18,
-    "paperPnl": -6405.11,
-    "maxCorrelation": 0.625,
+    "oosSharpe": -0.38,
+    "oosDrawdown": -32.42,
+    "sharpeDecay": -0.2,
+    "paperPnl": -6905.49,
+    "maxCorrelation": 0.649,
     "dominantFactor": "Credit beta",
     "strengths": [
       "Limited Sharpe decay"
