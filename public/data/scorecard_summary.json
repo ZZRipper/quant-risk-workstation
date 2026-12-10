@@ -5,34 +5,34 @@
     "Revise": 16,
     "Reject": 4
   },
-  "averageScore": 47.5,
+  "averageScore": 47.8,
   "topStrategy": {
     "id": "STR-14",
     "name": "WQ Alpha 071 - Composite Rank",
-    "score": 59.0,
+    "score": 59.1,
     "decision": "Revise"
   },
   "middleStrategy": {
-    "id": "STR-17",
-    "name": "WQ Alpha 088 - Liquidity Adjusted Momentum",
-    "score": 50.0,
+    "id": "STR-05",
+    "name": "WQ Alpha 021 - Trend Stability",
+    "score": 49.9,
     "decision": "Revise"
   },
   "bottomStrategy": {
     "id": "STR-09",
     "name": "WQ Alpha 041 - High-Low Range",
-    "score": 25.3,
+    "score": 26.1,
     "decision": "Reject"
   },
   "mostCrowded": {
     "id": "STR-12",
     "name": "WQ Alpha 055 - Turnover Reversal",
-    "maxCorrelation": 0.979
+    "maxCorrelation": 0.978
   },
   "highestOosSharpe": {
     "id": "STR-14",
     "name": "WQ Alpha 071 - Composite Rank",
-    "oosSharpe": 1.36
+    "oosSharpe": 1.38
   },
   "worstOosDrawdown": {
     "id": "STR-03",
@@ -44,24 +44,24 @@
       "id": "STR-14",
       "name": "WQ Alpha 071 - Composite Rank",
       "sleeve": "Composite",
-      "score": 59.0,
+      "score": 59.1,
       "decision": "Revise",
       "recommendedAction": "Research changes before adding capital",
       "components": {
-        "oosPerformance": 93.9,
+        "oosPerformance": 94.8,
         "robustness": 100.0,
         "drawdownControl": 42.9,
         "costEfficiency": 0.0,
-        "diversification": 50.8,
+        "diversification": 50.3,
         "factorIndependence": 30.6,
-        "paperBehavior": 13.7,
+        "paperBehavior": 13.3,
         "hitRate": 61.0
       },
-      "oosSharpe": 1.36,
+      "oosSharpe": 1.38,
       "oosDrawdown": -19.28,
-      "sharpeDecay": 0.86,
-      "paperPnl": -20906.99,
-      "maxCorrelation": 0.697,
+      "sharpeDecay": 0.9,
+      "paperPnl": -21020.49,
+      "maxCorrelation": 0.699,
       "dominantFactor": "Credit beta",
       "strengths": [
         "OOS performance remains strong",
@@ -75,26 +75,26 @@
       "reviewBucket": "Top score"
     },
     {
-      "id": "STR-17",
-      "name": "WQ Alpha 088 - Liquidity Adjusted Momentum",
-      "sleeve": "Liquidity",
-      "score": 50.0,
+      "id": "STR-05",
+      "name": "WQ Alpha 021 - Trend Stability",
+      "sleeve": "Trend",
+      "score": 49.9,
       "decision": "Revise",
       "recommendedAction": "Research changes before adding capital",
       "components": {
-        "oosPerformance": 81.4,
+        "oosPerformance": 80.5,
         "robustness": 100.0,
-        "drawdownControl": 13.3,
+        "drawdownControl": 10.9,
         "costEfficiency": 0.0,
         "diversification": 33.0,
-        "factorIndependence": 34.3,
-        "paperBehavior": 14.7,
-        "hitRate": 61.0
+        "factorIndependence": 39.6,
+        "paperBehavior": 15.3,
+        "hitRate": 61.5
       },
-      "oosSharpe": 1.07,
-      "oosDrawdown": -26.68,
-      "sharpeDecay": 0.6,
-      "paperPnl": -42229.41,
+      "oosSharpe": 1.05,
+      "oosDrawdown": -27.27,
+      "sharpeDecay": 0.35,
+      "paperPnl": -37283.18,
       "maxCorrelation": 0.768,
       "dominantFactor": "Value beta",
       "strengths": [
@@ -104,7 +104,7 @@
       "weaknesses": [
         "OOS drawdown is high",
         "Cost or turnover drag is high",
-        "High correlation with STR-11, STR-05, STR-16"
+        "High correlation with STR-17, STR-06, STR-15"
       ],
       "reviewBucket": "Middle score"
     },
@@ -112,24 +112,24 @@
       "id": "STR-09",
       "name": "WQ Alpha 041 - High-Low Range",
       "sleeve": "Volatility",
-      "score": 25.3,
+      "score": 26.1,
       "decision": "Reject",
       "recommendedAction": "Remove from active candidate set",
       "components": {
         "oosPerformance": 0.0,
-        "robustness": 77.1,
+        "robustness": 79.4,
         "drawdownControl": 0.0,
         "costEfficiency": 0.0,
-        "diversification": 63.5,
+        "diversification": 66.0,
         "factorIndependence": 32.2,
-        "paperBehavior": 5.6,
-        "hitRate": 51.5
+        "paperBehavior": 6.2,
+        "hitRate": 52.0
       },
-      "oosSharpe": -0.35,
+      "oosSharpe": -0.32,
       "oosDrawdown": -32.64,
-      "sharpeDecay": -0.15,
-      "paperPnl": -6968.5,
-      "maxCorrelation": 0.646,
+      "sharpeDecay": -0.11,
+      "paperPnl": -6745.57,
+      "maxCorrelation": 0.636,
       "dominantFactor": "Credit beta",
       "strengths": [
         "Limited Sharpe decay"
