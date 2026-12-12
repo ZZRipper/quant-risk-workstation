@@ -5,45 +5,45 @@
   "riskTone": "Defensive slowdown",
   "growth": {
     "direction": "Falling",
-    "score": -0.0848
+    "score": -0.0852
   },
   "inflation": {
     "direction": "Falling",
-    "score": -0.1369
+    "score": -0.1563
   },
   "stress": {
     "direction": "Rising",
-    "score": 0.0456
+    "score": 0.0406
   },
   "indicators": [
     {
       "name": "Equity proxy 3m",
-      "value": "-7.73%",
+      "value": "-7.08%",
       "signal": "growth"
     },
     {
       "name": "Size proxy 3m",
-      "value": "-0.75%",
+      "value": "-1.44%",
       "signal": "growth"
     },
     {
       "name": "Commodity proxy 3m",
-      "value": "-11.61%",
+      "value": "-13.33%",
       "signal": "inflation"
     },
     {
       "name": "Rates proxy 3m",
-      "value": "2.08%",
+      "value": "2.29%",
       "signal": "inflation"
     },
     {
       "name": "Volatility proxy 3m",
-      "value": "7.22%",
+      "value": "6.47%",
       "signal": "stress"
     },
     {
       "name": "Credit proxy 3m",
-      "value": "-2.66%",
+      "value": "-2.41%",
       "signal": "stress"
     }
   ],

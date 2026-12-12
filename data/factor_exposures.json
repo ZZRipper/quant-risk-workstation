@@ -7,7 +7,7 @@
   },
   {
     "name": "Size beta",
-    "value": 0.375,
+    "value": 0.374,
     "limit": 0.2,
     "status": "Breach"
   },
@@ -49,7 +49,7 @@
   },
   {
     "name": "Commodity beta",
-    "value": 0.318,
+    "value": 0.317,
     "limit": 0.2,
     "status": "Breach"
   }
