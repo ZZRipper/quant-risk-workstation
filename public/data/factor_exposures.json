@@ -13,19 +13,19 @@
   },
   {
     "name": "Value beta",
-    "value": -0.804,
+    "value": -0.803,
     "limit": 0.2,
     "status": "Breach"
   },
   {
     "name": "Momentum beta",
-    "value": 0.804,
+    "value": 0.803,
     "limit": 0.25,
     "status": "Breach"
   },
   {
     "name": "Rates beta",
-    "value": -0.174,
+    "value": -0.175,
     "limit": 0.2,
     "status": "Warning"
   },
@@ -43,7 +43,7 @@
   },
   {
     "name": "USD beta",
-    "value": -0.346,
+    "value": -0.344,
     "limit": 0.2,
     "status": "Breach"
   },
