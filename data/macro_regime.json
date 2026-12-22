@@ -1,72 +1,80 @@
 {
-  "source": "Yahoo ETF proxy fallback",
-  "quadrant": "Falling growth + falling inflation",
-  "businessCycle": "Contraction",
-  "riskTone": "Defensive slowdown",
+  "source": "FRED + Yahoo ETF proxy",
+  "quadrant": "Rising growth + falling inflation",
+  "businessCycle": "Recovery",
+  "riskTone": "Risk-on",
   "growth": {
-    "direction": "Falling",
-    "score": -0.0695
+    "direction": "Rising",
+    "score": 0.0372
   },
   "inflation": {
     "direction": "Falling",
-    "score": -0.1012
+    "score": -0.1291
   },
   "stress": {
     "direction": "Rising",
-    "score": 0.0494
+    "score": 0.0276
   },
   "indicators": [
     {
-      "name": "Equity proxy 3m",
-      "value": "-7.03%",
+      "name": "Industrial production 6m",
+      "value": "0.50%",
       "signal": "growth"
     },
     {
-      "name": "Size proxy 3m",
-      "value": "0.07%",
+      "name": "Payrolls 6m",
+      "value": "0.22%",
       "signal": "growth"
+    },
+    {
+      "name": "Unemployment 6m change",
+      "value": "-0.30 pts",
+      "signal": "growth"
+    },
+    {
+      "name": "CPI YoY",
+      "value": "3.73%",
+      "signal": "inflation"
+    },
+    {
+      "name": "10Y breakeven change",
+      "value": "-0.10 pts",
+      "signal": "inflation"
     },
     {
       "name": "Commodity proxy 3m",
-      "value": "-10.41%",
+      "value": "-12.27%",
       "signal": "inflation"
     },
     {
-      "name": "Rates proxy 3m",
-      "value": "-0.28%",
-      "signal": "inflation"
-    },
-    {
-      "name": "Volatility proxy 3m",
-      "value": "6.30%",
+      "name": "Baa spread 3m change",
+      "value": "-0.42 pts",
       "signal": "stress"
     },
     {
-      "name": "Credit proxy 3m",
-      "value": "-1.36%",
+      "name": "VIX 3m change",
+      "value": "3.18 pts",
       "signal": "stress"
     }
   ],
   "guidance": [
     {
-      "sleeve": "Rates / Defensive",
+      "sleeve": "Momentum / Trend",
       "tilt": "Prefer",
-      "reason": "Falling inflation can support duration while growth slows."
+      "reason": "Growth is improving while inflation pressure is easing."
     },
     {
-      "sleeve": "Cyclical / Credit",
-      "tilt": "Reduce",
-      "reason": "Growth weakness can hurt cyclical earnings and spread-sensitive assets."
+      "sleeve": "Credit / Cyclical",
+      "tilt": "Prefer",
+      "reason": "Risk appetite and credit conditions are usually more supportive."
     },
     {
-      "sleeve": "Reversal",
+      "sleeve": "Defensive / Low Vol",
       "tilt": "Neutral",
-      "reason": "Mean reversion can work, but needs tight drawdown controls."
+      "reason": "Useful for balance, but not the primary regime beneficiary."
     }
   ],
   "warnings": [
-    "Review credit-sensitive and cyclical stock sleeves for drawdown risk.",
     "Credit or volatility stress is rising; tighten risk limits before increasing allocation."
-  ],
-  "fallbackReason": "No FRED series available"
+  ]
 }
