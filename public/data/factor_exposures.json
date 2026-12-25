@@ -7,7 +7,7 @@
   },
   {
     "name": "Size beta",
-    "value": 0.371,
+    "value": 0.37,
     "limit": 0.2,
     "status": "Breach"
   },
@@ -25,7 +25,7 @@
   },
   {
     "name": "Rates beta",
-    "value": -0.175,
+    "value": -0.176,
     "limit": 0.2,
     "status": "Warning"
   },
@@ -43,7 +43,7 @@
   },
   {
     "name": "USD beta",
-    "value": -0.341,
+    "value": -0.342,
     "limit": 0.2,
     "status": "Breach"
   },
