@@ -60,7 +60,7 @@
       "oosSharpe": 1.02,
       "oosDrawdown": -17.86,
       "sharpeDecay": 0.43,
-      "paperPnl": 26894.1,
+      "paperPnl": 26851.05,
       "maxCorrelation": 0.755,
       "dominantFactor": "Credit beta",
       "strengths": [
@@ -95,7 +95,7 @@
       "oosSharpe": 1.06,
       "oosDrawdown": -28.35,
       "sharpeDecay": 0.35,
-      "paperPnl": -36414.82,
+      "paperPnl": -36414.75,
       "maxCorrelation": 0.798,
       "dominantFactor": "Value beta",
       "strengths": [
@@ -129,7 +129,7 @@
       "oosSharpe": -0.3,
       "oosDrawdown": -34.93,
       "sharpeDecay": -0.1,
-      "paperPnl": -6583.52,
+      "paperPnl": -6583.46,
       "maxCorrelation": 0.697,
       "dominantFactor": "Credit beta",
       "strengths": [

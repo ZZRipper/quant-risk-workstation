@@ -19,7 +19,7 @@
     "oosSharpe": 1.02,
     "oosDrawdown": -17.86,
     "sharpeDecay": 0.43,
-    "paperPnl": 26894.1,
+    "paperPnl": 26851.05,
     "maxCorrelation": 0.755,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -53,7 +53,7 @@
     "oosSharpe": 1.39,
     "oosDrawdown": -19.65,
     "sharpeDecay": 0.9,
-    "paperPnl": -14251.79,
+    "paperPnl": -14251.74,
     "maxCorrelation": 0.751,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -86,7 +86,7 @@
     "oosSharpe": 1.0,
     "oosDrawdown": -17.36,
     "sharpeDecay": 0.47,
-    "paperPnl": 17734.8,
+    "paperPnl": 17734.85,
     "maxCorrelation": 0.879,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -120,7 +120,7 @@
     "oosSharpe": 1.08,
     "oosDrawdown": -17.59,
     "sharpeDecay": 0.53,
-    "paperPnl": 28867.38,
+    "paperPnl": 28867.4,
     "maxCorrelation": 0.92,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -154,7 +154,7 @@
     "oosSharpe": 1.19,
     "oosDrawdown": -19.16,
     "sharpeDecay": 1.03,
-    "paperPnl": 32457.03,
+    "paperPnl": 32457.14,
     "maxCorrelation": 0.984,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -221,7 +221,7 @@
     "oosSharpe": 1.08,
     "oosDrawdown": -23.91,
     "sharpeDecay": 0.8,
-    "paperPnl": 35898.6,
+    "paperPnl": 35898.68,
     "maxCorrelation": 0.984,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -255,7 +255,7 @@
     "oosSharpe": 1.0,
     "oosDrawdown": -17.3,
     "sharpeDecay": 1.0,
-    "paperPnl": -3487.72,
+    "paperPnl": -3487.71,
     "maxCorrelation": 0.856,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -288,7 +288,7 @@
     "oosSharpe": 1.25,
     "oosDrawdown": -28.7,
     "sharpeDecay": 0.88,
-    "paperPnl": -29291.08,
+    "paperPnl": -29291.06,
     "maxCorrelation": 0.748,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -321,7 +321,7 @@
     "oosSharpe": 1.12,
     "oosDrawdown": -28.21,
     "sharpeDecay": 0.68,
-    "paperPnl": -38360.97,
+    "paperPnl": -38360.98,
     "maxCorrelation": 0.798,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -354,7 +354,7 @@
     "oosSharpe": 1.06,
     "oosDrawdown": -28.35,
     "sharpeDecay": 0.35,
-    "paperPnl": -36414.82,
+    "paperPnl": -36414.75,
     "maxCorrelation": 0.798,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -420,7 +420,7 @@
     "oosSharpe": 1.22,
     "oosDrawdown": -37.17,
     "sharpeDecay": 0.53,
-    "paperPnl": -127474.29,
+    "paperPnl": -127474.18,
     "maxCorrelation": 0.789,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -453,7 +453,7 @@
     "oosSharpe": 0.78,
     "oosDrawdown": -39.88,
     "sharpeDecay": 0.71,
-    "paperPnl": -31229.39,
+    "paperPnl": -31229.48,
     "maxCorrelation": 0.697,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -485,7 +485,7 @@
     "oosSharpe": 1.08,
     "oosDrawdown": -30.69,
     "sharpeDecay": 0.55,
-    "paperPnl": -35562.82,
+    "paperPnl": -35562.94,
     "maxCorrelation": 0.881,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -518,7 +518,7 @@
     "oosSharpe": 0.89,
     "oosDrawdown": -33.27,
     "sharpeDecay": 0.66,
-    "paperPnl": -27953.48,
+    "paperPnl": -27953.54,
     "maxCorrelation": 0.881,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -551,7 +551,7 @@
     "oosSharpe": 0.41,
     "oosDrawdown": -31.12,
     "sharpeDecay": 0.84,
-    "paperPnl": -7746.94,
+    "paperPnl": -7746.97,
     "maxCorrelation": 0.573,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -584,7 +584,7 @@
     "oosSharpe": 0.64,
     "oosDrawdown": -28.04,
     "sharpeDecay": 0.08,
-    "paperPnl": -45428.58,
+    "paperPnl": -45428.67,
     "maxCorrelation": 0.879,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -616,7 +616,7 @@
     "oosSharpe": 0.37,
     "oosDrawdown": -28.01,
     "sharpeDecay": 0.46,
-    "paperPnl": -3970.7,
+    "paperPnl": -3970.71,
     "maxCorrelation": 0.771,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -648,7 +648,7 @@
     "oosSharpe": -0.3,
     "oosDrawdown": -34.93,
     "sharpeDecay": -0.1,
-    "paperPnl": -6583.52,
+    "paperPnl": -6583.46,
     "maxCorrelation": 0.697,
     "dominantFactor": "Credit beta",
     "strengths": [
