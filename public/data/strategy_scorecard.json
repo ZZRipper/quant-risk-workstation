@@ -19,7 +19,7 @@
     "oosSharpe": 1.05,
     "oosDrawdown": -17.86,
     "sharpeDecay": 0.49,
-    "paperPnl": 22262.88,
+    "paperPnl": 22298.54,
     "maxCorrelation": 0.768,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -53,7 +53,7 @@
     "oosSharpe": 1.39,
     "oosDrawdown": -19.65,
     "sharpeDecay": 0.93,
-    "paperPnl": -17720.04,
+    "paperPnl": -17720.0,
     "maxCorrelation": 0.765,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -86,7 +86,7 @@
     "oosSharpe": 1.11,
     "oosDrawdown": -17.59,
     "sharpeDecay": 0.6,
-    "paperPnl": 21692.72,
+    "paperPnl": 21692.75,
     "maxCorrelation": 0.919,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -120,7 +120,7 @@
     "oosSharpe": 0.99,
     "oosDrawdown": -17.36,
     "sharpeDecay": 0.49,
-    "paperPnl": 14729.12,
+    "paperPnl": 14729.18,
     "maxCorrelation": 0.886,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -154,7 +154,7 @@
     "oosSharpe": 1.21,
     "oosDrawdown": -19.16,
     "sharpeDecay": 1.09,
-    "paperPnl": 27157.77,
+    "paperPnl": 27157.71,
     "maxCorrelation": 0.984,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -188,7 +188,7 @@
     "oosSharpe": 0.99,
     "oosDrawdown": -20.94,
     "sharpeDecay": 0.1,
-    "paperPnl": -27906.31,
+    "paperPnl": -27906.34,
     "maxCorrelation": 0.726,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -221,7 +221,7 @@
     "oosSharpe": 1.12,
     "oosDrawdown": -23.91,
     "sharpeDecay": 0.89,
-    "paperPnl": 29964.63,
+    "paperPnl": 29964.55,
     "maxCorrelation": 0.984,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -255,7 +255,7 @@
     "oosSharpe": 1.03,
     "oosDrawdown": -17.3,
     "sharpeDecay": 1.06,
-    "paperPnl": -4770.38,
+    "paperPnl": -4770.34,
     "maxCorrelation": 0.858,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -288,7 +288,7 @@
     "oosSharpe": 1.24,
     "oosDrawdown": -28.7,
     "sharpeDecay": 0.89,
-    "paperPnl": -33304.43,
+    "paperPnl": -33304.38,
     "maxCorrelation": 0.741,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -321,7 +321,7 @@
     "oosSharpe": 1.13,
     "oosDrawdown": -28.21,
     "sharpeDecay": 0.72,
-    "paperPnl": -40390.51,
+    "paperPnl": -40390.25,
     "maxCorrelation": 0.783,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -354,7 +354,7 @@
     "oosSharpe": 1.07,
     "oosDrawdown": -28.35,
     "sharpeDecay": 0.39,
-    "paperPnl": -40945.87,
+    "paperPnl": -40945.92,
     "maxCorrelation": 0.783,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -387,7 +387,7 @@
     "oosSharpe": 1.08,
     "oosDrawdown": -25.68,
     "sharpeDecay": 0.48,
-    "paperPnl": -58183.7,
+    "paperPnl": -58307.69,
     "maxCorrelation": 0.788,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -420,7 +420,7 @@
     "oosSharpe": 1.23,
     "oosDrawdown": -37.17,
     "sharpeDecay": 0.58,
-    "paperPnl": -129410.71,
+    "paperPnl": -129410.68,
     "maxCorrelation": 0.788,
     "dominantFactor": "Value beta",
     "strengths": [
@@ -453,7 +453,7 @@
     "oosSharpe": 0.78,
     "oosDrawdown": -39.88,
     "sharpeDecay": 0.71,
-    "paperPnl": -33370.59,
+    "paperPnl": -33370.51,
     "maxCorrelation": 0.701,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -485,7 +485,7 @@
     "oosSharpe": 1.06,
     "oosDrawdown": -30.69,
     "sharpeDecay": 0.53,
-    "paperPnl": -41711.54,
+    "paperPnl": -41711.58,
     "maxCorrelation": 0.897,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -551,7 +551,7 @@
     "oosSharpe": 0.41,
     "oosDrawdown": -31.12,
     "sharpeDecay": 0.86,
-    "paperPnl": -8623.85,
+    "paperPnl": -8623.87,
     "maxCorrelation": 0.578,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -584,7 +584,7 @@
     "oosSharpe": 0.66,
     "oosDrawdown": -28.04,
     "sharpeDecay": 0.13,
-    "paperPnl": -49548.73,
+    "paperPnl": -49472.21,
     "maxCorrelation": 0.886,
     "dominantFactor": "Credit beta",
     "strengths": [
@@ -641,7 +641,7 @@
       "drawdownControl": 0.0,
       "costEfficiency": 0.0,
       "diversification": 49.8,
-      "factorIndependence": 31.8,
+      "factorIndependence": 31.9,
       "paperBehavior": 7.1,
       "hitRate": 51.5
     },
